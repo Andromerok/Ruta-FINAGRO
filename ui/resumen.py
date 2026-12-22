@@ -95,6 +95,12 @@ def render_resumen():
 
         st.dataframe(
             programas[columnas_mostrar],
+            column_config={
+                "nombrePrograma": st.column_config.TextColumn(
+                    "Nombre del programa",
+                    width="large"
+                )
+            },
             use_container_width=True,
             hide_index=True
         )
