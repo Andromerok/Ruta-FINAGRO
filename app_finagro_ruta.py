@@ -71,6 +71,7 @@ S.setdefault("programas", [])
 
 if S.pantalla == "home":
 
+    st.caption("Datos actualizados al 8 de diciembre de 2026")
     render_home(
         df_agd,
         df_productor,
